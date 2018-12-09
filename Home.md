@@ -18,7 +18,11 @@ Most existing libraries in this space do so using attributes and reflection. I f
 
 It needs to be fairly trivial to create parsers for some of the most commonly used commands: git, find, dotnet along with similar help generation.
 
-- Example
-  - Hello World
-- Install
-- Usage
+### Install + Start Hacking
+    Install-Package ArgParser -Version 1.0.0-rc3
+    dotnet add package ArgParser --version 1.0.0-rc3
+    paket add ArgParser --version 1.0.0-rc3
+
+[Setup your context](https://github.com/tysmithnet/arg-parser/blob/master/ArgParser/ArgParser.Testing.Common/DefaultBuilder.cs)
+
+[Parse some args](https://github.com/tysmithnet/arg-parser/blob/master/ArgParser/ArgParser.TestApp/Program.cs)
